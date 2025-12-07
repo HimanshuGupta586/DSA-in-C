@@ -1,0 +1,38 @@
+# ============================
+# Git Ignore for DSA in C
+# ============================
+
+########## Build & Binary Files ##########
+*.o
+*.out
+*.exe
+*.a
+*.so
+*.dll
+*.dylib
+
+# Compiled folders (if you group builds)
+build/
+dist/
+bin/
+obj/
+
+########## System Files ##########
+# Windows
+Thumbs.db
+desktop.ini
+
+########## IDE & Editor Specific ##########
+# VS Code
+.vscode/
+.code-workspace
+
+
+########## Logs, Dump, Others ##########
+*.log
+*.tmp
+*.cache
+*.bak
+
+# Temp backups
+*~
